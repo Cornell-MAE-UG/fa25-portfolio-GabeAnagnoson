@@ -83,8 +83,11 @@ footer {
 }
 
 .project-video--portrait {
-  max-width: 420px;
-  max-height: 70vh;
+  width: auto;
+  height: 55vh;
+  max-width: 100%;
+  max-height: 450px;
+  object-fit: contain;
 }
 
 .project-video--landscape {

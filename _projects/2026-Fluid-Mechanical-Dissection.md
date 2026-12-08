@@ -10,9 +10,6 @@ wide: true
 
 As a part of the class MAE 3230 - Introductory Fluid Mechanics, my team and I dissassembled and analyzed one fluid mechanical device. We were assigned a Weedwacker and below are our Teardown and Analysis of the Weedwacker and its fluid mechanical components.
 
-
-
-
 ## Teardown
 
 <video class="project-video project-video--portrait" controls playsinline preload="metadata" aria-label="FMD teardown video">
