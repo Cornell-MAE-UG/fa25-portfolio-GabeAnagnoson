@@ -4,6 +4,7 @@ title: Heart System Dynamics Analysis
 description: For MAE-3260 System Dynamics, Looking into how hearts and pacemakers work
 technologies: [MATLAB, System Dynamics]
 image: /assets/images/heart.jpeg
+wide: true
 ---
 
 ## Project Overview

@@ -230,3 +230,6 @@ For example, change the text width by changing the `max-width` of `.container`:
   max-width: 1000px;
 }
 ```
+
+For a wider individual page, add `wide: true` to its front matter. This uses a
+1100px content width without changing the width of other pages.
