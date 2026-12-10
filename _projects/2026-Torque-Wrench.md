@@ -50,8 +50,36 @@ Machinability rating, average
 
 # Results
 
-1. <p>My result for stress is:</p>
+1. My result CAD Model is as follows, with dimensions 28in x 0.66in x 0.66in, found by iterating the MATLAB file for of before, with the newly selected material.
 <img
-  src="{{ '/assets/images/TorqueWrenchBaseDesignAnsysStress.png' | relative_url }}"
+  src="{{ '/assets/images/TorqueWrenchImprovedDesignCAD.png' | relative_url }}"
+  alt="CAD Model of Improved Torque Wrench Design"
+  style="max-width: 100%; height: auto;">
+
+2. The material selected is Aluminum 6061 T6, for its ductility as to reach the deflection criteria without failure. In addition it is recyclable, resistiant to fresh water corrosion, and very machinabale, all making it a good choice for a mass produced, reliable tool.
+
+3. Loads were applied to the Finite Element Model in ANSYS using the Static Structural Test, selecting force, and since the force is actually a moment L distance away from the end of the wrench, divided 600 lbf-in by the my wrench lever arm of 28 in, to get a magnitude of 21.43 lbf, and in the -Z axis direction. Selecting the end face of the wrench and inputting those parameters gives us the proper force conditions. For the boundary conditions I first selected the 4 side faces of the wrench head, as those would be the faces fixed in place by a nut when the wrench is in use. Then from the same static structural test menu, I selected displacement, and set all axis of displacement for those faces to zero, mimicking a fixed condition as this prevents any movements or rotations from these faces.
+<img
+  src="{{ '/assets/images/TorqueWrenchConditionsDiagram.png' | relative_url }}"
   alt="ANSYS stress result for the torque wrench"
   style="max-width: 100%; height: auto;">
+
+4. Contour plot of maximum normall stress from Finite Element Analysis:
+<img
+  src="{{ '/assets/images/TorqueWrenchImprovedDesignStress.png' | relative_url }}"
+  alt="ANSYS stress result for the torque wrench"
+  style="max-width: 100%; height: auto;">
+
+5. The maximum normal stress from the FEM calculation is around the head of the wrench. However, this is not actually
+
+6. This design weights 1.19 lbs, would cost $1.54, is recyclable, resistant to fresh water corrosion, and easily machinable. All in all, making it a cheap and effective option satisfying all of our design goals.
+
+# Reflection
+
+1. There are a lot of other factors to consider in this design if it was to be manufactured and sold. They could include things like narrowing the shape down to something easier to hold, more cylindrical, while maintaining its strength in the points of higher stress concentration. Another factor would be the method with which you chose to machine it, as that can have an impact on the cost of the design, and would vary by material. Economically, a consideration could be location of where you manufacture or sell your wrench to maximize the profit or how you market it to customers.
+
+2. To fully design this wrench it might take some specific analysis of the dimensions of a human hand and how it is able to best hold and output force into the wrench. This could impact the diameter of certain points, grips you could add, or even adjust the overall design and ratio of length to width/thickness. Skills to be able to manufacture such a wrench would include machining, probably with CNC, Lathe, Mill. In addition, while Aluminum 6061 T6 can often be purchased outright, if you were to start from scratch alloying, and heat treatment along with any metal working to shape it before reductive processes would be required.
+
+3. This knowledge could be found through researching studies on hand size and grip to find the best position, or even just conducting your own surveys designing the shapes and diameters based upon measurements you take of people. The skills required would be more difficult, often these machining processes require someone already with the knowledge to teach you, but most machines come with instructions and industrial standards can provide a lot of knowledge and instruction as for how to be capable of manufacturing the wrench.
+
+4. Lifelong learning is essential for engineers to continuously stay on top of the most up to date, safest, and most efficient methods for doing their jobs. On top of maximizing safety and their time, continuous learning ensures that you do not become stagnant in problem solving ability. Learning enables neural elasticity, which makes you more capable and more equiped to solve problems and think creatively, ensuring a better engineer.
