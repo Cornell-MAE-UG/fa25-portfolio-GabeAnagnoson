@@ -2,30 +2,31 @@
 layout: project
 title: Torque Wrench
 description: For MAE-3270 Mechanics of Materials, 
-technologies: [CAD, Ansys]
+technologies: [CAD, ANSYS]
 image: TorqueWrench.jpeg
 wide: true
 ---
 
 ## Baseline Design
 
-# Results
+### Results
 
 1. First I used a MATLAB code to solve for the criteria of the base design, a deflection of 1in, safety factor of strength of 2, safety factor of crack growth of 2, and safety factor of fatigue of 1.5. The base design is a M42 Steel 16in x 0.45in x 0.5in rod and the MATLAB calculations produced the following result:
-
-TorqueWrenchDesign
-Load point deflection = 0.4214 in (fails deflection criteria)
-Max normal stress = 35.56 ksi
-
-Safety factor for strength = 10.41
-Safety factor for crack growth = 1.063 (fails crack growth criteria)
-Safety factor for fatigue = 4.219
-
-Weight = 1.04 lb
-Material cost = $6.26
-Recyclable: yes
-Resistance to fresh water corrosion, acceptable
-Machinability rating, average
+<br>
+TorqueWrenchDesign<br>
+Load point deflection = 0.4214 in (fails deflection criteria)<br>
+Max normal stress = 35.56 ksi<br>
+<br>
+Safety factor for strength = 10.41<br>
+Safety factor for crack growth = 1.063 (fails crack growth criteria)<br>
+Safety factor for fatigue = 4.219<br>
+<br>
+Weight = 1.04 lb<br>
+Material cost = $6.26<br>
+Recyclable: yes<br>
+Resistance to fresh water corrosion, acceptable<br>
+Machinability rating, average<br>
+<br>
 
 2. Next, we used ANSYS to complete a Finite Element Model of this base design for the torque wrench to compare to our hand calculations. 
 <p>The ANSYS result for deflection is:</p>
@@ -40,7 +41,7 @@ Machinability rating, average
   alt="ANSYS stress result for the torque wrench"
   style="max-width: 100%; height: auto;">
 
-# Questions
+### Questions
 
 1. The hand calculation produced a max normal stress of 35.56 ksi, while the ANSYS result produces a max normal stress of  34.83 ksi, not significantly different, but enough the indicate a difference of methods. This is largely due to the mesh sizes not placing a node at every possible stress location, and only approximating the maximum by the largest stress on the neutral axis. Meanwhile, the hand calculations use an equation which assumes infinitesimally small elements, which give us a larger, more precise result.
 
@@ -48,7 +49,7 @@ Machinability rating, average
 
 ## My Design
 
-# Results
+### Results
 
 1. My result CAD Model is as follows, with dimensions 28in x 0.66in x 0.66in, found by iterating the MATLAB file for of before, with the newly selected material.
 <img
@@ -74,7 +75,7 @@ Machinability rating, average
 
 6. This design weights 1.19 lbs, would cost $1.54, is recyclable, resistant to fresh water corrosion, and easily machinable. All in all, making it a cheap and effective option satisfying all of our design goals.
 
-# Reflection
+### Reflection
 
 1. There are a lot of other factors to consider in this design if it was to be manufactured and sold. They could include things like narrowing the shape down to something easier to hold, more cylindrical, while maintaining its strength in the points of higher stress concentration. Another factor would be the method with which you chose to machine it, as that can have an impact on the cost of the design, and would vary by material. Economically, a consideration could be location of where you manufacture or sell your wrench to maximize the profit or how you market it to customers.
 
