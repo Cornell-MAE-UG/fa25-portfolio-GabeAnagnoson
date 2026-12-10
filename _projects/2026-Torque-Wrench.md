@@ -12,7 +12,7 @@ wide: true
 ### Results
 
 1. First I used a MATLAB code to solve for the criteria of the base design, a deflection of 1in, safety factor of strength of 2, safety factor of crack growth of 2, and safety factor of fatigue of 1.5. The base design is a M42 Steel 16in x 0.45in x 0.5in rod and the MATLAB calculations produced the following result:
-<br>
+<br><br>
 TorqueWrenchDesign<br>
 Load point deflection = 0.4214 in (fails deflection criteria)<br>
 Max normal stress = 35.56 ksi<br>
@@ -52,7 +52,7 @@ Machinability rating, average<br>
 ### Results
 
 1. My result CAD Model is as follows, with dimensions 28in x 0.66in x 0.66in, found by iterating the MATLAB file for of before, with the newly selected material.
-<img
+<br><img
   src="{{ '/assets/images/TorqueWrenchImprovedDesignCAD.png' | relative_url }}"
   alt="CAD Model of Improved Torque Wrench Design"
   style="max-width: 100%; height: auto;">
@@ -60,18 +60,18 @@ Machinability rating, average<br>
 2. The material selected is Aluminum 6061 T6, for its ductility as to reach the deflection criteria without failure. In addition it is recyclable, resistiant to fresh water corrosion, and very machinabale, all making it a good choice for a mass produced, reliable tool.
 
 3. Loads were applied to the Finite Element Model in ANSYS using the Static Structural Test, selecting force, and since the force is actually a moment L distance away from the end of the wrench, divided 600 lbf-in by the my wrench lever arm of 28 in, to get a magnitude of 21.43 lbf, and in the -Z axis direction. Selecting the end face of the wrench and inputting those parameters gives us the proper force conditions. For the boundary conditions I first selected the 4 side faces of the wrench head, as those would be the faces fixed in place by a nut when the wrench is in use. Then from the same static structural test menu, I selected displacement, and set all axis of displacement for those faces to zero, mimicking a fixed condition as this prevents any movements or rotations from these faces.
-<img
+<br><img
   src="{{ '/assets/images/TorqueWrenchConditionsDiagram.png' | relative_url }}"
   alt="ANSYS stress result for the torque wrench"
   style="max-width: 100%; height: auto;">
 
 4. Contour plot of maximum normall stress from Finite Element Analysis:
-<img
+<br><img
   src="{{ '/assets/images/TorqueWrenchImprovedDesignStress.png' | relative_url }}"
   alt="ANSYS stress result for the torque wrench"
   style="max-width: 100%; height: auto;">
 
-5. The maximum normal stress from the FEM calculation is around the head of the wrench. However, this is not actually
+5. The maximum normal stress from the FEM calculation is around the head of the wrench, giving an absurdly high value of around 50,000ksi. However, due to stress concentrations, and while it might actually reach a value around this, it is not functionally it is being spread over such a small area around the head of the wrench, that it won't really experience any significant failures due to this stress, it would simply be tiny deformations around those edges. The real maximum normal stress occurs at a similar place to the base design, just slightly beyond the head, and along the neutral axis. The values match just about as well as with the base design too, with ANSYS finding 13.3 ksi, and hand calculations finding 12.5 ksi.
 
 6. This design weights 1.19 lbs, would cost $1.54, is recyclable, resistant to fresh water corrosion, and easily machinable. All in all, making it a cheap and effective option satisfying all of our design goals.
 
